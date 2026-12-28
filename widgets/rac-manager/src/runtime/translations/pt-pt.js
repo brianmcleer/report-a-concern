@@ -308,7 +308,7 @@ System.register([], function (e) {
         exportingToExcelPleaseWait: "Exportando para Excel, por favor aguarde...",
         exportToLocaleStringTicketsToExcel: "Exportação {toLocaleString} tickets para o Excel",
         exporting: "A exportar...",
-        loading: "A carregar…",
+        loading: "A carregar...",
         unknownError: "erro desconhecido",
         unserializableError: "erro inserializável",
         ticketValueFullCatStatusStatusLabelPriority: "Bilhete {value}{fullCat}, situação {statusLabel}, prioridade {priLabel}",

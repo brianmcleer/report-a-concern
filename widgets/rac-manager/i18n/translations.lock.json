@@ -326,14 +326,14 @@
       },
       "locales": {
         "ar": {
-          "file": "cd687878203a",
+          "file": "fd5abdc69451",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 44,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -1093,6 +1093,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "غير معروف",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "فقط مرئية للموظفين",
               "src": "machine",
@@ -1127,6 +1132,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "غير مسماة",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "الموظفون الداخليون",
@@ -1177,6 +1187,11 @@
               "t": "وسائل الإعلام التالية",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Photo {lbIdx}",
@@ -1448,11 +1463,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "إعداد الخرائط حسب النطاق الحالي",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "of of",
               "src": "machine",
@@ -1676,14 +1686,14 @@
           }
         },
         "bg": {
-          "file": "ecbe0871deaa",
+          "file": "c2159f70389a",
           "counts": {
-            "esri": 46,
-            "esri-check": 4,
+            "esri": 45,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -2443,6 +2453,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Неизвестно",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Само видими за персонала",
               "src": "machine",
@@ -2477,6 +2492,11 @@
               "t": "Видео {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Без име",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Персонал · Вътрешен",
@@ -2527,6 +2547,11 @@
               "t": "Следваща медия",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Видео",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Снимка {lbIdx}",
@@ -2798,11 +2823,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Филтриране по текущата степен на картата",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "на",
               "src": "machine",
@@ -3026,14 +3046,14 @@
           }
         },
         "bs": {
-          "file": "8b9e0d4a3db2",
+          "file": "f803ac5984de",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 47,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 255,
+            "machine": 257,
             "stale": 0,
             "missing": 12
           },
@@ -3783,6 +3803,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Vidljivo je samo osoblju",
               "src": "machine",
@@ -3802,6 +3827,11 @@
               "t": "Pogledaj cijelu veličinu: {att_name}",
               "src": "machine",
               "h": "56d63e23ff9b"
+            },
+            "unnamed": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Osoblje · Interno",
@@ -3852,6 +3882,11 @@
               "t": "SljedeÄi mediji",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "keysToNavigateEscToClose": {
               "t": "← → tipke za navigaciju · Esc za zatvaranje",
@@ -4098,11 +4133,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtriraj prema trenutnoj mjeri mape",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "od",
               "src": "machine",
@@ -4316,14 +4346,14 @@
           }
         },
         "ca": {
-          "file": "de228799a476",
+          "file": "0a545d4c4a56",
           "counts": {
-            "esri": 46,
+            "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 270,
             "stale": 0,
             "missing": 0
           },
@@ -5088,6 +5118,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Desconegut",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Només visible per a personal",
               "src": "machine",
@@ -5122,6 +5157,11 @@
               "t": "Vídeo {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Sense nom",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Staf Interior",
@@ -5172,6 +5212,11 @@
               "t": "Suport següent",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Vídeo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Foto {lbIdx}",
@@ -5443,11 +5488,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtre per l' extensió del mapa actual",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "de",
               "src": "machine",
@@ -5671,14 +5711,14 @@
           }
         },
         "cs": {
-          "file": "06236bed2afe",
+          "file": "9ea9bf801225",
           "counts": {
             "esri": 44,
-            "esri-check": 5,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -6438,6 +6478,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Neznámé",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Viditelné pouze pro zaměstnance",
               "src": "machine",
@@ -6472,6 +6517,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Nepojmenovaný",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Zaměstnanci · Vnitřní",
@@ -6798,11 +6848,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrovat podle aktuálního rozsahu mapy",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "z",
               "src": "machine",
@@ -7026,14 +7071,14 @@
           }
         },
         "da": {
-          "file": "f18afc89be38",
+          "file": "3b3b4d2b885a",
           "counts": {
-            "esri": 46,
+            "esri": 45,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -7793,6 +7838,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Ukendt",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Kun synlig for personalet",
               "src": "machine",
@@ -7827,6 +7877,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Unavngivet",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personale · Interne",
@@ -8153,11 +8208,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrér efter nuværende kortudstrækning",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "af",
               "src": "machine",
@@ -8381,14 +8431,14 @@
           }
         },
         "de": {
-          "file": "f14c41d7aef5",
+          "file": "9045e3cb9288",
           "counts": {
             "esri": 43,
-            "esri-check": 3,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 271,
+            "machine": 272,
             "stale": 0,
             "missing": 0
           },
@@ -9163,6 +9213,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Unbekannt",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Nur für das Personal sichtbar",
               "src": "machine",
@@ -9197,6 +9252,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Unbenannt",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personal · Interne",
@@ -9523,11 +9583,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filter nach aktueller Kartenausdehnung",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "von",
               "src": "machine",
@@ -9751,14 +9806,14 @@
           }
         },
         "el": {
-          "file": "53078c58f869",
+          "file": "d8f494394aa5",
           "counts": {
-            "esri": 44,
-            "esri-check": 4,
+            "esri": 41,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 269,
+            "machine": 271,
             "stale": 0,
             "missing": 0
           },
@@ -10528,6 +10583,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Άγνωστο",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Μόνον ορατό στο προσωπικό",
               "src": "machine",
@@ -10562,6 +10622,11 @@
               "t": "Βίντεο {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Χωρίς όνομα",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Προσωπικό · Εσωτερικό",
@@ -10612,6 +10677,11 @@
               "t": "Επόμενο μέσο",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Βίντεο",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Φωτογραφία {lbIdx}",
@@ -10883,11 +10953,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Φίλτρο κατά την τρέχουσα έκταση χάρτη",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "του",
               "src": "machine",
@@ -11111,14 +11176,14 @@
           }
         },
         "es": {
-          "file": "b151d5655ad3",
+          "file": "46d970b4aff8",
           "counts": {
-            "esri": 47,
+            "esri": 45,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -11878,6 +11943,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Desconocido",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Sólo visible para el personal",
               "src": "machine",
@@ -11912,6 +11982,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Sin nombre",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personal interno",
@@ -11962,6 +12037,11 @@
               "t": "Próximos medios",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Foto {lbIdx}",
@@ -12233,11 +12313,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtro por extensión del mapa actual",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "de",
               "src": "machine",
@@ -12461,14 +12536,14 @@
           }
         },
         "et": {
-          "file": "e6053215a861",
+          "file": "f99801d88559",
           "counts": {
-            "esri": 45,
-            "esri-check": 4,
+            "esri": 43,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -13228,6 +13303,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Tundmatu",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Nähtav ainult personalile",
               "src": "machine",
@@ -13262,6 +13342,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Nimetu",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personal · Sisemised töötajad",
@@ -13588,11 +13673,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtreerimine aktiivse kaardi ulatuse järgi",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "ühest",
               "src": "machine",
@@ -13816,14 +13896,14 @@
           }
         },
         "fi": {
-          "file": "6d004ed9198b",
+          "file": "8a0517d1e727",
           "counts": {
-            "esri": 47,
+            "esri": 46,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -14583,6 +14663,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Tuntematon",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Ainoastaan henkilöstölle näkyvät",
               "src": "machine",
@@ -14617,6 +14702,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Nimetön",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Henkilöstö · Sisäinen henkilöstö",
@@ -14943,11 +15033,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Suodata nykyisen kartan laajuuden mukaan",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "/",
               "src": "machine",
@@ -15171,14 +15256,14 @@
           }
         },
         "fr": {
-          "file": "8562bd45a0e9",
+          "file": "40245b4dd314",
           "counts": {
-            "esri": 42,
-            "esri-check": 1,
+            "esri": 39,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 274,
+            "machine": 276,
             "stale": 0,
             "missing": 0
           },
@@ -15968,6 +16053,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Inconnu",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Uniquement visible pour le personnel",
               "src": "machine",
@@ -16002,6 +16092,11 @@
               "t": "Vidéo {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Sans nom",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personnel interne",
@@ -16052,6 +16147,11 @@
               "t": "Médias suivants",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Vidéo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Photo {lbIdx}",
@@ -16323,11 +16423,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrer par l'étendue de la carte actuelle",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "des",
               "src": "machine",
@@ -16556,14 +16651,14 @@
           }
         },
         "he": {
-          "file": "9431101203d0",
+          "file": "03af225c7227",
           "counts": {
-            "esri": 45,
-            "esri-check": 5,
+            "esri": 42,
+            "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -17323,6 +17418,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "לא ידוע",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "רק גלויים לצוות",
               "src": "machine",
@@ -17357,6 +17457,11 @@
               "t": "וידאו {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "ללא שם",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "המונחים: Internal",
@@ -17407,6 +17512,11 @@
               "t": "התקשורת הבאה",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "וידאו",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "צילום תמונה {lbIdx}",
@@ -17678,11 +17788,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "פילטר לפי המפה הנוכחית",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "של",
               "src": "machine",
@@ -17906,14 +18011,14 @@
           }
         },
         "hr": {
-          "file": "5fedb139c6be",
+          "file": "0255be21952b",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 47,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 263,
+            "machine": 265,
             "stale": 0,
             "missing": 4
           },
@@ -18673,6 +18778,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Vidljivo samo osoblju",
               "src": "machine",
@@ -18697,6 +18807,11 @@
               "t": "Pogledaj cijelu veličinu: {att_name}",
               "src": "machine",
               "h": "56d63e23ff9b"
+            },
+            "unnamed": {
+              "t": "Neimenovano",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Osoblje · Unutarnji",
@@ -18747,6 +18862,11 @@
               "t": "Sljedeći mediji",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Slika {lbIdx}",
@@ -19013,11 +19133,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtriraj prema trenutnom opsegu mape",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "od",
               "src": "machine",
@@ -19236,14 +19351,14 @@
           }
         },
         "hu": {
-          "file": "8d566ed779da",
+          "file": "9274cb037518",
           "counts": {
-            "esri": 47,
-            "esri-check": 3,
+            "esri": 43,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -20003,6 +20118,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Ismeretlen",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Csak a személyzet számára látható",
               "src": "machine",
@@ -20037,6 +20157,11 @@
               "t": "Videó {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Név nélkül",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Személyzet · Belső",
@@ -20087,6 +20212,11 @@
               "t": "Következő média",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Videó",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Fotó {lbIdx}",
@@ -20358,11 +20488,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Szűrés aktuális térkép szerint",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "II.",
               "src": "machine",
@@ -20586,14 +20711,14 @@
           }
         },
         "id": {
-          "file": "e3ef3b5938ee",
+          "file": "215bc552c003",
           "counts": {
-            "esri": 43,
-            "esri-check": 4,
+            "esri": 41,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 270,
+            "machine": 271,
             "stale": 0,
             "missing": 0
           },
@@ -21358,6 +21483,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Tak dikenal",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Hanya terlihat oleh staf",
               "src": "machine",
@@ -21392,6 +21522,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Tanpa nama",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Staf",
@@ -21723,11 +21858,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filter dengan jangkauan peta saat ini",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "dari",
               "src": "machine",
@@ -21951,14 +22081,14 @@
           }
         },
         "it": {
-          "file": "33dcae5679cb",
+          "file": "6412ef03f099",
           "counts": {
-            "esri": 46,
-            "esri-check": 3,
+            "esri": 43,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -22718,6 +22848,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Sconosciuto",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Solo visibile al personale",
               "src": "machine",
@@ -22752,6 +22887,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Senza nome",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personale · Interno",
@@ -23078,11 +23218,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtra per estensione della mappa corrente",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "di",
               "src": "machine",
@@ -23306,14 +23441,14 @@
           }
         },
         "ja": {
-          "file": "9b863d4a04c7",
+          "file": "2d0a6ef4b92f",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 45,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -24073,6 +24208,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "未知の",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "スタッフのみ可視",
               "src": "machine",
@@ -24107,6 +24247,11 @@
               "t": "ビデオ {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "名称変更",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "スタッフ・社内",
@@ -24157,6 +24302,11 @@
               "t": "次のメディア",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "ビデオ",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "プロフィール {lbIdx}",
@@ -24428,11 +24578,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "現在の地図の程度でフィルター",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "インフォメーション",
               "src": "machine",
@@ -24656,14 +24801,14 @@
           }
         },
         "ko": {
-          "file": "7d2cf9af825c",
+          "file": "db4984e60336",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 44,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -25423,6 +25568,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "이름 *",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "자주 묻는 질문",
               "src": "machine",
@@ -25457,6 +25607,11 @@
               "t": "한국어 {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "이름 *",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "직원 · 내부",
@@ -25507,6 +25662,11 @@
               "t": "다음 미디어",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "한국어",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "- 사진 {lbIdx}",
@@ -25778,11 +25938,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "현재 지도 범위로 필터",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "이름 *",
               "src": "machine",
@@ -26006,14 +26161,14 @@
           }
         },
         "lt": {
-          "file": "5eeb7134e968",
+          "file": "54bd2c195824",
           "counts": {
-            "esri": 46,
+            "esri": 44,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -26773,6 +26928,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Nežinoma",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Matomas tik darbuotojams",
               "src": "machine",
@@ -26807,6 +26967,11 @@
               "t": "Vaizdo įrašas {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Nepavadinta",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Darbuotojai · Vidaus",
@@ -26857,6 +27022,11 @@
               "t": "Kita žiniasklaida",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Vaizdo įrašas",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Nuotrauka {lbIdx}",
@@ -27128,11 +27298,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtruoti pagal dabartinio žemėlapio apimtį",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "iš",
               "src": "machine",
@@ -27356,14 +27521,14 @@
           }
         },
         "lv": {
-          "file": "f18049c4819a",
+          "file": "b8d9be8390b8",
           "counts": {
             "esri": 46,
-            "esri-check": 3,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 268,
             "stale": 0,
             "missing": 1
           },
@@ -28123,6 +28288,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Nezināms",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Tikai darbiniekiem",
               "src": "machine",
@@ -28157,6 +28327,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Nenosaukts",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Darbinieki · Iekšējie",
@@ -28478,11 +28653,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrēt pēc pašreizējā kartes apjoma",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "skaits *",
               "src": "machine",
@@ -28706,14 +28876,14 @@
           }
         },
         "no": {
-          "file": "7a30fcf62442",
+          "file": "7e05d8857dd7",
           "counts": {
-            "esri": 46,
-            "esri-check": 2,
+            "esri": 44,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 269,
+            "machine": 270,
             "stale": 0,
             "missing": 0
           },
@@ -29473,6 +29643,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Ukjend",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Bare synlig for ansatte",
               "src": "machine",
@@ -29507,6 +29682,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Uten navn",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personale · Internt",
@@ -29838,11 +30018,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrer etter gjeldende kart",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "av",
               "src": "machine",
@@ -30066,14 +30241,14 @@
           }
         },
         "nl": {
-          "file": "abc1fcd8c435",
+          "file": "ca43efbdf726",
           "counts": {
-            "esri": 45,
+            "esri": 44,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 270,
+            "machine": 271,
             "stale": 0,
             "missing": 0
           },
@@ -30843,6 +31018,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Onbekend",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Alleen zichtbaar voor personeel",
               "src": "machine",
@@ -30877,6 +31057,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Naamloos",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personeel · Intern",
@@ -31203,11 +31388,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filteren op huidige kaartomvang",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "van",
               "src": "machine",
@@ -31431,14 +31611,14 @@
           }
         },
         "pl": {
-          "file": "00481202b921",
+          "file": "409307d014cf",
           "counts": {
-            "esri": 43,
+            "esri": 41,
             "esri-check": 7,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -32198,6 +32378,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Nieznany",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Tylko widoczne dla personelu",
               "src": "machine",
@@ -32232,6 +32417,11 @@
               "t": "Wideo {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Bez nazwy",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personel · Wewnętrzny",
@@ -32282,6 +32472,11 @@
               "t": "Następne media",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Wideo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Zdjęcie {lbIdx}",
@@ -32553,11 +32748,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtruj według obecnego zakresu mapy",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "z",
               "src": "machine",
@@ -32781,14 +32971,14 @@
           }
         },
         "pt-br": {
-          "file": "5c483dcb02f4",
+          "file": "79be97c4dccd",
           "counts": {
-            "esri": 46,
+            "esri": 44,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -33548,6 +33738,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Desconhecido",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Apenas visível para o pessoal",
               "src": "machine",
@@ -33582,6 +33777,11 @@
               "t": "Vídeo {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Sem nome.",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Pessoal.",
@@ -33632,6 +33832,11 @@
               "t": "Próxima mídia",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Vídeo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Foto {lbIdx}",
@@ -33903,11 +34108,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrar pela extensão atual do mapa",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "de",
               "src": "machine",
@@ -34131,14 +34331,14 @@
           }
         },
         "pt-pt": {
-          "file": "6398ec8425aa",
+          "file": "161a9b0fb74f",
           "counts": {
-            "esri": 46,
+            "esri": 44,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -34898,6 +35098,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Desconhecido",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Apenas visível para o pessoal",
               "src": "machine",
@@ -34932,6 +35137,11 @@
               "t": "Vídeo {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Sem nome",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Pessoal · Interno",
@@ -34982,6 +35192,11 @@
               "t": "Próximo meio",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Vídeo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Foto {lbIdx}",
@@ -35253,11 +35468,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrar pela extensão atual do mapa",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "de",
               "src": "machine",
@@ -35481,14 +35691,14 @@
           }
         },
         "ro": {
-          "file": "ce4096c39822",
+          "file": "d62869129ebc",
           "counts": {
-            "esri": 43,
-            "esri-check": 4,
+            "esri": 41,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 268,
             "stale": 0,
             "missing": 3
           },
@@ -36248,6 +36458,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Necunoscut",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Numai pentru personal",
               "src": "machine",
@@ -36282,6 +36497,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Fără nume",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personal · Intern",
@@ -36603,11 +36823,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtru după amploarea hărții curente",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "din",
               "src": "machine",
@@ -36831,14 +37046,14 @@
           }
         },
         "ru": {
-          "file": "ebac884454b7",
+          "file": "bb4682c164f1",
           "counts": {
             "esri": 43,
-            "esri-check": 6,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 268,
+            "machine": 270,
             "stale": 0,
             "missing": 0
           },
@@ -37603,6 +37818,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "неизвестный",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Видно только сотрудникам",
               "src": "machine",
@@ -37637,6 +37857,11 @@
               "t": "Видео {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Безымянный",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Персонал: Внутренний",
@@ -37687,6 +37912,11 @@
               "t": "Next СМИ",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Видео",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Фото {lbIdx}",
@@ -37958,11 +38188,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Фильтр по текущему размеру карты",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "из",
               "src": "machine",
@@ -38186,14 +38411,14 @@
           }
         },
         "sk": {
-          "file": "122465e3e193",
+          "file": "578af36d284c",
           "counts": {
-            "esri": 43,
-            "esri-check": 3,
+            "esri": 40,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 263,
+            "machine": 264,
             "stale": 0,
             "missing": 8
           },
@@ -38943,6 +39168,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Neznáme",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Viditeľné len pre personál",
               "src": "machine",
@@ -38977,6 +39207,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Bez mena",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personál · Interný",
@@ -39293,11 +39528,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filter podľa aktuálneho rozsahu mapy",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "z",
               "src": "machine",
@@ -39516,14 +39746,14 @@
           }
         },
         "sl": {
-          "file": "aea10e39a43e",
+          "file": "d846d6f82b70",
           "counts": {
-            "esri": 47,
-            "esri-check": 3,
+            "esri": 46,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 261,
+            "machine": 263,
             "stale": 0,
             "missing": 6
           },
@@ -40268,6 +40498,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Neznano",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Vidno le osebju",
               "src": "machine",
@@ -40302,6 +40537,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Neimenovano",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Osebje · Notranji",
@@ -40352,6 +40592,11 @@
               "t": "Naslednji mediji",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Fotografija {lbIdx}",
@@ -40608,11 +40853,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtriraj po trenutnem obsegu zemljevida",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "o",
               "src": "machine",
@@ -40836,14 +41076,14 @@
           }
         },
         "sr": {
-          "file": "1406a2d8785a",
+          "file": "cd32fd1fe35e",
           "counts": {
-            "esri": 46,
-            "esri-check": 3,
+            "esri": 45,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 264,
+            "machine": 266,
             "stale": 0,
             "missing": 4
           },
@@ -41598,6 +41838,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Vidljivo je samo osoblju.",
               "src": "machine",
@@ -41632,6 +41877,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Neimenovano",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Osoblje _BAR_ Unutrašnjost",
@@ -41682,6 +41932,11 @@
               "t": "Sledeći mediji",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Fotografija {lbIdx}",
@@ -41948,11 +42203,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtriraj prema trenutnoj meri mape",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "od",
               "src": "machine",
@@ -42171,14 +42421,14 @@
           }
         },
         "sv": {
-          "file": "c6701ebb4b62",
+          "file": "3d54f87a531f",
           "counts": {
-            "esri": 46,
-            "esri-check": 2,
+            "esri": 43,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 269,
+            "machine": 270,
             "stale": 0,
             "missing": 0
           },
@@ -42938,6 +43188,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Okänd",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Endast synlig för personalen",
               "src": "machine",
@@ -42972,6 +43227,11 @@
               "t": "Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Unnamed",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personal · Intern",
@@ -43303,11 +43563,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Filtrera efter aktuell kartvikt",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "av",
               "src": "machine",
@@ -43531,14 +43786,14 @@
           }
         },
         "th": {
-          "file": "72991d598c95",
+          "file": "69760c72d534",
           "counts": {
-            "esri": 47,
-            "esri-check": 3,
+            "esri": 46,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -44298,6 +44553,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "ไม่ทราบ",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "มองเห็นเฉพาะพนักงาน",
               "src": "machine",
@@ -44332,6 +44592,11 @@
               "t": "วิดีโอ {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "ไม่มีชื่อ",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "บุคลากรภายใน",
@@ -44382,6 +44647,11 @@
               "t": "สื่อถัดไป",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "วิดีโอ",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "รูปภาพ {lbIdx}",
@@ -44653,11 +44923,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "กรองโดยขอบเขตแผนที่ปัจจุบัน",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "ของ",
               "src": "machine",
@@ -44881,14 +45146,14 @@
           }
         },
         "tr": {
-          "file": "7b3bacdb513f",
+          "file": "ab26e82b010d",
           "counts": {
-            "esri": 45,
-            "esri-check": 4,
+            "esri": 42,
+            "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 268,
             "stale": 0,
             "missing": 1
           },
@@ -45643,6 +45908,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Bilinmeyen Bilinmeyen Bilinmeyen Bilinmeyen Bilinmeyen",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Sadece personel için görünür",
               "src": "machine",
@@ -45677,6 +45947,11 @@
               "t": "Video Video Video {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Unnamed",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Personel · İç",
@@ -46003,11 +46278,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Mevcut harita ölçüde filtre",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of",
               "src": "machine",
@@ -46231,14 +46501,14 @@
           }
         },
         "zh-cn": {
-          "file": "bc6f03f51982",
+          "file": "48c34c14606e",
           "counts": {
-            "esri": 47,
+            "esri": 45,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -46998,6 +47268,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "未知",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "只有工作人员能看到",
               "src": "machine",
@@ -47032,6 +47307,11 @@
               "t": "视频 {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "未命名",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "内部工作人员",
@@ -47082,6 +47362,11 @@
               "t": "下一个媒体",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "视频",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "图片 {lbIdx}",
@@ -47353,11 +47638,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "按当前映射范围过滤",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "页:1",
               "src": "machine",
@@ -47581,14 +47861,14 @@
           }
         },
         "uk": {
-          "file": "926b7700bfaa",
+          "file": "0789e41a010d",
           "counts": {
-            "esri": 48,
+            "esri": 46,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -48348,6 +48628,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Невідомо",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Тільки видимі для персоналу",
               "src": "machine",
@@ -48382,6 +48667,11 @@
               "t": "Відео {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Без назви",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Персонал · Внутрішні",
@@ -48432,6 +48722,11 @@
               "t": "Головна",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "Відео",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "Фото {lbIdx}",
@@ -48703,11 +48998,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Фільтр по поточній карті",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "з",
               "src": "machine",
@@ -48931,14 +49221,14 @@
           }
         },
         "vi": {
-          "file": "b15093c3e9d8",
+          "file": "3751a1d6d448",
           "counts": {
             "esri": 44,
-            "esri-check": 4,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 269,
+            "machine": 270,
             "stale": 0,
             "missing": 0
           },
@@ -49703,6 +49993,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "Không rõ",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "Chỉ hiện ra cho nhân viên",
               "src": "machine",
@@ -49737,6 +50032,11 @@
               "t": "Ảnh động {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "Không tên",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "Nhân viên · nội bộ",
@@ -50063,11 +50363,6 @@
               "src": "machine",
               "h": "536275602db0"
             },
-            "uiFilterByCurrentMapExtent": {
-              "t": "Lọc theo phạm vi bản đồ hiện tại",
-              "src": "machine",
-              "h": "ba919bfd39ee"
-            },
             "uiOf": {
               "t": "Kho",
               "src": "machine",
@@ -50291,14 +50586,14 @@
           }
         },
         "zh-hk": {
-          "file": "c5e8fa2be1aa",
+          "file": "ebc9ef4b1c3f",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 45,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -51058,6 +51353,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "未知",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "只有員工能看到",
               "src": "machine",
@@ -51092,6 +51392,11 @@
               "t": "影片 {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "未命名",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "内部",
@@ -51142,6 +51447,11 @@
               "t": "下一個媒體",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "影片",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "照片 {lbIdx}",
@@ -51412,11 +51722,6 @@
               "t": "只顯示目前地圖檢視中的票目",
               "src": "machine",
               "h": "536275602db0"
-            },
-            "uiFilterByCurrentMapExtent": {
-              "t": "按目前的地圖範圍过滤",
-              "src": "machine",
-              "h": "ba919bfd39ee"
             },
             "uiOf": {
               "t": "四,",
@@ -51641,14 +51946,14 @@
           }
         },
         "zh-tw": {
-          "file": "c5e8fa2be1aa",
+          "file": "ebc9ef4b1c3f",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 45,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 267,
+            "machine": 269,
             "stale": 0,
             "missing": 0
           },
@@ -52408,6 +52713,11 @@
               "src": "machine",
               "h": "207b24fc9b92"
             },
+            "unknown": {
+              "t": "未知",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "onlyVisibleToStaff": {
               "t": "只有員工能看到",
               "src": "machine",
@@ -52442,6 +52752,11 @@
               "t": "影片 {att_name}",
               "src": "machine",
               "h": "473c5c364f8a"
+            },
+            "unnamed": {
+              "t": "未命名",
+              "src": "machine",
+              "h": "9b115c99b1da"
             },
             "staffInternal": {
               "t": "内部",
@@ -52492,6 +52807,11 @@
               "t": "下一個媒體",
               "src": "machine",
               "h": "9578922cdc28"
+            },
+            "video": {
+              "t": "影片",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "photoLbIdx": {
               "t": "照片 {lbIdx}",
@@ -52762,11 +53082,6 @@
               "t": "只顯示目前地圖檢視中的票目",
               "src": "machine",
               "h": "536275602db0"
-            },
-            "uiFilterByCurrentMapExtent": {
-              "t": "按目前的地圖範圍过滤",
-              "src": "machine",
-              "h": "ba919bfd39ee"
             },
             "uiOf": {
               "t": "四,",
@@ -55072,8 +55387,8 @@
         "fr": {
           "file": "d2861fe73faf",
           "counts": {
-            "esri": 2,
-            "esri-check": 0,
+            "esri": 1,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,

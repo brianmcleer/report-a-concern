@@ -5,6 +5,11 @@ All notable changes to the RAC Ticket Manager widget are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.4 (2026-12-28)
+
+- Accessibility (WCAG 1.4.3): two status badge colors did not have enough contrast with their white text. Status 3 went from `#d97706` (3.19:1) to `#b45309` (5.02:1) and status 4 (Resolved) from `#16a34a` (3.30:1) to `#15803d` (5.02:1). The matching row accents use the same colors.
+- Accessibility (WCAG 2.1 AA): the widget now loads the shared accessibility patch (`src/shared/a11y-patch.ts` 1.0.0) once per page. It corrects markup in Esri's own parts that fails axe 4.10.2 scans and has no setting: the builder Window (`aria-modal` on `role="document"`, dialog named only "Window"), the Views Navigation and Menu widgets (`role="menu"` around a tab list), nested group layers in the layer list (`treegrid` inside `rowgroup`), unnamed dropdown buttons, and Text widgets that scroll with no keyboard access. It does not run in the builder. Set `window.__cgjA11yPatchOff = true` to switch it off. Re-check after each Experience Builder upgrade.
+
 ## 1.2.3 (2026-10-15)
 
 - Fixed: the ticket table, ticket cards and the detail pane crashed with `TypeError: t is not a function` after the localization pass. The generated `t(...)` translation calls sat inside scopes where `t` is the ticket object (`filteredTickets.map((t) => ...)`, `visibleTickets.map((t) => ...)` and `const { sel: t } = this.state`), so the ticket shadowed the translator. All 130 calls now use the module translator `__t(...)`, which is never shadowed.

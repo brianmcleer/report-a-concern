@@ -270,7 +270,7 @@ System.register([], function (e) {
         uiChooseSortOrderForTicketList: "选择票单的排序顺序",
         uiListViewStyle: "列表视图样式",
         uiOnlyShowTicketsVisibleInThe: "只显示当前地图视图可见的票",
-        uiFilterByCurrentMapExtent: "按当前映射范围过滤",
+        uiFilterByCurrentMapExtent: "按当前地图范围过滤",
         uiOf: "页:1",
         uiTicketsPg: "罚单 · pg",
         uiRefreshTicketList: "刷新票单",

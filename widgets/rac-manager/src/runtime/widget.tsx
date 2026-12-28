@@ -5,6 +5,7 @@ import { Button, TextInput, TextArea, Select, Option } from "jimu-ui";
 import { CalciteIcon } from "calcite-components";
 import { beacon } from '../shared/beacon';
 import type { BeaconHandle } from '../shared/beacon';
+import { installA11yPatch } from '../shared/a11y-patch';
 import { useTokens, type Tokens } from "./theme";
 import HelpPopup from "./components/HelpPopup";
 import FirstRunHint from "./components/FirstRunHint";
@@ -32,7 +33,9 @@ const __t = (id: string, values?: { [key: string]: any }): string => {
 // ./lib/labels so the node tests can load them without the widget.
 // Status and priority chip colors. Brand colors with no theme token; the
 // label text always sits beside them, so nothing relies on the color alone.
-const SC: Record<number, string> = { 1: "#2563eb", 2: "#7c3aed", 3: "#d97706", 4: "#16a34a", 5: "#6b7280" };
+// Status colors carry white badge text, so each must be at least 4.5:1 against #fff (WCAG 1.4.3).
+// 3 was #d97706 (3.19:1) and 4 was #16a34a (3.30:1); both are now 5.02:1.
+const SC: Record<number, string> = { 1: "#2563eb", 2: "#7c3aed", 3: "#b45309", 4: "#15803d", 5: "#6b7280" };
 const PC: Record<number, string> = { 1: "#6b7280", 2: "#2563eb", 3: "#d97706", 4: "#dc2626" };
 const PG = 50;
 // Max length of the internal_notes column on the ticket layer. Resolution/closure
@@ -1253,6 +1256,8 @@ export default class Widget extends React.PureComponent<AllWidgetProps<any>, St>
 
     componentDidMount() {
         this.beacon = beacon.init(this.props);
+        // Shared accessibility patch for Esri's own markup (see shared/a11y-patch.ts).
+        installA11yPatch();
         this.setState({ hintDismissed: readHelpHint(this.props.id) });
         document.addEventListener("mousedown", this.handleClickOutside);
         document.addEventListener("keydown", this.handleEsc);

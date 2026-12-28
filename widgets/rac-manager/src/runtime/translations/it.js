@@ -270,7 +270,7 @@ System.register([], function (e) {
         uiChooseSortOrderForTicketList: "Scegli l'ordine per la lista dei biglietti",
         uiListViewStyle: "List view style",
         uiOnlyShowTicketsVisibleInThe: "Mostra solo i biglietti visibili nell'attuale mappa",
-        uiFilterByCurrentMapExtent: "Filtra per estensione della mappa corrente",
+        uiFilterByCurrentMapExtent: "Filtra per estensione mappa corrente",
         uiOf: "di",
         uiTicketsPg: "biglietti · pg",
         uiRefreshTicketList: "Aggiorna la lista dei biglietti",

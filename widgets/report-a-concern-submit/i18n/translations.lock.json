@@ -3,7 +3,7 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "47ebf709eaf1",
+      "en": "f74700da9147",
       "keys": 139,
       "hashes": {
         "_widgetLabel": "b4c289cd9eda",
@@ -43,7 +43,7 @@
         "thisLocationIsOutsideTheService": "5aaf265b3ef1",
         "searchAnAddressOrTapUse": "d45ebcbd3b5b",
         "searchAnAddressDropAPin": "bd5b78700694",
-        "nextDetailsRarr": "4b734a987932",
+        "nextDetailsRarr": "ee8d2a397b6c",
         "whatSTheConcern": "8be9716a0552",
         "category": "a3c686e711e4",
         "loadingAvailableCategories": "f5f0714c4ddc",
@@ -64,7 +64,7 @@
         "orDragDrop": "9ddf49cdc8ed",
         "takePhotoIWithCamera": "45e2ae71b7c0",
         "jpegPngWebPOrHeicMax": "c82db2744fa4",
-        "nextContactRarr": "5b4eadca272a",
+        "nextContactRarr": "907cce8f05b1",
         "howCanWeReachYou": "fb905130625e",
         "name": "709a23220f2c",
         "yourFullName": "d9047642f7c4",
@@ -72,7 +72,7 @@
         "usedForStatusUpdates": "5e34e72592c0",
         "phoneOptional": "df21aeef8f34",
         "_10DigitUsNumberEG": "bde87a097510",
-        "reviewRarr": "c4779997a9db",
+        "reviewRarr": "2d28dc8a0ba1",
         "reviewYourReport": "1cc187a860ca",
         "locationSummary": "59a49b1d84a6",
         "location": "d219c68101f5",
@@ -148,15 +148,15 @@
       },
       "locales": {
         "ar": {
-          "file": "1f008ba9b343",
+          "file": "697be7e45ef8",
           "counts": {
-            "esri": 12,
-            "esri-check": 1,
+            "esri": 11,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
-            "stale": 0,
+            "machine": 123,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -336,9 +336,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "التالي: التفاصيل؛",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "التالي: التفاصيل →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "ما هو القلق؟",
@@ -431,14 +431,19 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "التالي: جهة الاتصال؛",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "التالي: جهة الاتصال →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "كيف يمكننا الوصول إليك؟",
               "src": "machine",
               "h": "fb905130625e"
+            },
+            "name": {
+              "t": "الاسم",
+              "src": "manual",
+              "h": "709a23220f2c"
             },
             "yourFullName": {
               "t": "اسمك الكامل",
@@ -461,9 +466,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review \"rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review \"rarr;"
             },
             "reviewYourReport": {
               "t": "Review your Report",
@@ -690,6 +695,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "تحميل…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "تقديم تقريرك، يرجى الانتظار",
               "src": "machine",
@@ -793,14 +803,14 @@
           }
         },
         "bg": {
-          "file": "53853905229f",
+          "file": "33d78fc516d6",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -981,9 +991,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Следващия: подробности & rorr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Следващия: подробности →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Какво те тревожи?",
@@ -1076,9 +1086,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Следващия: Контакт & rorr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Следващия: Контакт →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Как можем да се свържем с вас?",
@@ -1106,9 +1116,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Преглед & rorr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Преглед →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Преглед на доклада",
@@ -1335,6 +1345,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Зареждане…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Моля изчакайте доклада си.",
               "src": "machine",
@@ -1438,14 +1453,14 @@
           }
         },
         "bs": {
-          "file": "bd23dba8267c",
+          "file": "20e48f5ea87e",
           "counts": {
-            "esri": 12,
-            "esri-check": 1,
+            "esri": 13,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 115,
+            "machine": 112,
             "stale": 0,
             "missing": 11
           },
@@ -1621,9 +1636,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Sljedeći: Detalji &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Sljedeći: Detalji →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "U čemu je problem?",
@@ -1701,9 +1716,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Sljedeći: kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Sljedeći: kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kako da dođemo do vas?",
@@ -1731,9 +1746,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Pregled &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Pregled →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Pregledaj svoj izvještaj",
@@ -2028,14 +2043,14 @@
           }
         },
         "ca": {
-          "file": "062d70e71272",
+          "file": "bcb692b38316",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -2216,9 +2231,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Següent: Detalls & rorr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Següent: Detalls →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Què els preocupa?",
@@ -2311,9 +2326,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Següent: & rorr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Següent: →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Com podem arribar-hi?",
@@ -2341,9 +2356,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Revisió de & rrr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Revisió de →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Revisió del vostre informe",
@@ -2673,15 +2688,15 @@
           }
         },
         "cs": {
-          "file": "1c12afbb8ecd",
+          "file": "8f03afa24f0f",
           "counts": {
-            "esri": 11,
-            "esri-check": 2,
+            "esri": 10,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
-            "stale": 0,
+            "machine": 123,
+            "stale": 2,
             "missing": 0
           },
           "entries": {
@@ -2861,9 +2876,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Další: Details & rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Další: Details →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "V čem je problém?",
@@ -2956,14 +2971,19 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Next: Contact & rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "src": "stale",
+              "h": "907cce8f05b1",
+              "old": "Next: Contact & rarr;"
             },
             "howCanWeReachYou": {
               "t": "Jak se vám můžeme dovolat?",
               "src": "machine",
               "h": "fb905130625e"
+            },
+            "name": {
+              "t": "Název",
+              "src": "manual",
+              "h": "709a23220f2c"
             },
             "yourFullName": {
               "t": "Vaše celé jméno",
@@ -2986,9 +3006,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review & rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review & rarr;"
             },
             "reviewYourReport": {
               "t": "Přezkum Vaší zprávy",
@@ -3215,6 +3235,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Načítání…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Odevzdejte svou zprávu, prosím počkejte",
               "src": "machine",
@@ -3318,14 +3343,14 @@
           }
         },
         "da": {
-          "file": "77a1a84c3f7e",
+          "file": "71eafe14d830",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -3506,9 +3531,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Næste: Detaljer & rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Næste: Detaljer →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Hvad er bekymringen?",
@@ -3601,9 +3626,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Næste: Kontakt & rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Næste: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Hvordan kan vi nå dig?",
@@ -3631,9 +3656,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Gennemgå & rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Gennemgå →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Gennemgå din rapport",
@@ -3860,6 +3885,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Indlæser…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Indsend din rapport, vent venligst",
               "src": "machine",
@@ -3963,15 +3993,15 @@
           }
         },
         "de": {
-          "file": "1f6144f33943",
+          "file": "d5d8e8935abb",
           "counts": {
             "esri": 11,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 127,
-            "stale": 0,
+            "machine": 124,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -4151,9 +4181,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Weiter: Details &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Weiter: Details →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Was ist die Sorge?",
@@ -4246,9 +4276,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Weiter: Kontakt & rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Weiter: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Wie können wir Sie erreichen?",
@@ -4281,9 +4311,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review &rarr;"
             },
             "reviewYourReport": {
               "t": "Überprüfen Sie Ihren Bericht",
@@ -4510,6 +4540,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Wird geladen…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Einreichen Ihres Berichts, bitte warten",
               "src": "machine",
@@ -4613,14 +4648,14 @@
           }
         },
         "el": {
-          "file": "25adf0646a40",
+          "file": "6fb9961ce13a",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -4801,9 +4836,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Επόμενος: λεπτομέρειες & rarr?",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Επόμενος: λεπτομέρειες →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Ποια είναι η ανησυχία;",
@@ -4896,9 +4931,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Επόμενος: Επαφή & rarr?",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Επόμενος: Επαφή →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Πώς μπορούμε να σας βρούμε;",
@@ -4926,9 +4961,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Επανεξέταση & rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Επανεξέταση →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Ανασκόπηση της Έκθεσης Σας",
@@ -5258,15 +5293,15 @@
           }
         },
         "es": {
-          "file": "aa2a4b7e899a",
+          "file": "58809d0c0740",
           "counts": {
             "esri": 11,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 127,
-            "stale": 0,
+            "machine": 124,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -5446,9 +5481,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Siguiente: Details &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Siguiente: Details →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "¿Cuál es la preocupación?",
@@ -5541,9 +5576,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Siguiente: Contacto",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Siguiente: Contacto →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "¿Cómo podemos llegar?",
@@ -5571,9 +5606,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review \"rar;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review \"rar;"
             },
             "reviewYourReport": {
               "t": "Revisa tu informe",
@@ -5805,6 +5840,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Cargando…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Presentar su informe, por favor espere",
               "src": "machine",
@@ -5908,15 +5948,15 @@
           }
         },
         "et": {
-          "file": "17df1565fa89",
+          "file": "7e2eabcd45da",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
-            "machine": 126,
-            "stale": 0,
+            "machine": 123,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -6096,9 +6136,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Järgmisena: üksikasjad &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Järgmisena: üksikasjad →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Milles probleem?",
@@ -6191,9 +6231,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Järgmine: Kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Järgmine: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kuidas me sinuni jõuame?",
@@ -6221,9 +6261,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "&rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "&rarr;"
             },
             "reviewYourReport": {
               "t": "Vaata üle oma aruanne",
@@ -6553,14 +6593,14 @@
           }
         },
         "fi": {
-          "file": "c6079093aaa7",
+          "file": "2efb614c07ca",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -6741,9 +6781,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Seuraava: Yksityiskohdat &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Seuraava: Yksityiskohdat →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Mistä on kyse?",
@@ -6836,9 +6876,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Seuraava: Yhteystiedot &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Seuraava: Yhteystiedot →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Miten tavoitamme sinut?",
@@ -6866,9 +6906,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Uudelleentarkastelu",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Uudelleentarkastelu →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Tarkista raporttisi",
@@ -7095,6 +7135,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Ladataan…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Lähetän raporttisi, odota.",
               "src": "machine",
@@ -7198,14 +7243,14 @@
           }
         },
         "fr": {
-          "file": "67a5fa5e5b60",
+          "file": "840cd7280c3e",
           "counts": {
-            "esri": 12,
-            "esri-check": 0,
+            "esri": 11,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 127,
+            "machine": 124,
             "stale": 0,
             "missing": 0
           },
@@ -7386,9 +7431,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Suivant: Détails &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Suivant: Détails →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Quel est le problème ?",
@@ -7486,9 +7531,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Suivant: Contacter &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Suivant: Contacter →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Comment pouvons-nous vous joindre ?",
@@ -7516,9 +7561,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Examiner &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Examiner →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Examiner votre rapport",
@@ -7848,14 +7893,14 @@
           }
         },
         "he": {
-          "file": "0f219bd965ff",
+          "file": "bbaa5d29118f",
           "counts": {
-            "esri": 12,
-            "esri-check": 1,
+            "esri": 11,
+            "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -8036,9 +8081,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "הבא: פרטים &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "הבא: פרטים →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "מה הדאגה?",
@@ -8131,9 +8176,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "תגית: Contact &rarr",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "תגית: Contact →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "איך נוכל להגיע אליך?",
@@ -8161,9 +8206,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "ביקורת &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "ביקורת →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "בדוק את הדוח שלך",
@@ -8493,14 +8538,14 @@
           }
         },
         "hr": {
-          "file": "dce95f38b723",
+          "file": "42a78881c149",
           "counts": {
-            "esri": 12,
-            "esri-check": 1,
+            "esri": 13,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 125,
+            "machine": 122,
             "stale": 0,
             "missing": 1
           },
@@ -8681,9 +8726,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Sljedeći: Detalji &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Sljedeći: Detalji →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "U čemu je problem?",
@@ -8776,9 +8821,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Sljedeći: Kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Sljedeći: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kako vas možemo dobiti?",
@@ -8806,9 +8851,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Recenzija & rr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Recenzija →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Ponovite svoje izvješće",
@@ -9133,14 +9178,14 @@
           }
         },
         "hu": {
-          "file": "bd43d2902be0",
+          "file": "4beeaee5b7ce",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -9321,9 +9366,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Következő: Részletek & rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Következő: Részletek →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Mi a gond?",
@@ -9416,9 +9461,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Következő: Kapcsolat & rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Következő: Kapcsolat →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Hogyan érhetünk el?",
@@ -9446,9 +9491,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Felülvizsgálat & rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Felülvizsgálat →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Az Ön jelentésének felülvizsgálata",
@@ -9675,6 +9720,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Betöltés…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "A jelentés benyújtása, kérem várjon.",
               "src": "machine",
@@ -9778,14 +9828,14 @@
           }
         },
         "id": {
-          "file": "669e7c74d1bb",
+          "file": "5d8af921c8c5",
           "counts": {
             "esri": 10,
-            "esri-check": 2,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 5,
             "existing": 0,
-            "machine": 127,
+            "machine": 124,
             "stale": 0,
             "missing": 0
           },
@@ -9966,9 +10016,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Selanjutnya: Rincian & rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Selanjutnya: Rincian →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Ada apa?",
@@ -9999,6 +10049,11 @@
               "t": "- Pilih -",
               "src": "machine",
               "h": "3fcf5699bae0"
+            },
+            "description": {
+              "t": "Keterangan",
+              "src": "manual",
+              "h": "55f8ebc805e6"
             },
             "describeTheConcernInDetail": {
               "t": "Jelaskan keprihatinan secara rinci...",
@@ -10061,9 +10116,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Berikutnya: Kontak & rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Berikutnya: Kontak →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Bagaimana kami bisa menghubungimu?",
@@ -10096,9 +10151,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Ulasan & rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Ulasan →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Tinjau Laporan Anda",
@@ -10325,6 +10380,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Memuat…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Mengirimkan laporan Anda, silakan tunggu",
               "src": "machine",
@@ -10428,14 +10488,14 @@
           }
         },
         "it": {
-          "file": "5ee980647ecd",
+          "file": "e6e20f8d2ab4",
           "counts": {
-            "esri": 13,
-            "esri-check": 0,
+            "esri": 12,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -10616,9 +10676,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Il prossimo: Dettagli &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Il prossimo: Dettagli →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Qual è la preoccupazione?",
@@ -10711,9 +10771,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Successivo: Contatto &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Successivo: Contatto →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Come possiamo raggiungerla?",
@@ -10741,9 +10801,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Recensione &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Recensione →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Recensione del tuo rapporto",
@@ -11073,14 +11133,14 @@
           }
         },
         "ja": {
-          "file": "1adcf1e62ab0",
+          "file": "67c87187003a",
           "counts": {
-            "esri": 13,
-            "esri-check": 0,
+            "esri": 12,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -11261,9 +11321,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "次: 詳細 &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "次: 詳細 →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "どのような懸念がありますか?",
@@ -11356,9 +11416,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "次: 連絡先&rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "次: 連絡先 →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "連絡方法",
@@ -11386,9 +11446,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "レビュー &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "レビュー →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "レポートを確認する",
@@ -11718,14 +11778,14 @@
           }
         },
         "ko": {
-          "file": "cbfb8eef2e1c",
+          "file": "e4d4221040fb",
           "counts": {
-            "esri": 13,
-            "esri-check": 0,
+            "esri": 12,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 125,
+            "machine": 122,
             "stale": 0,
             "missing": 1
           },
@@ -11906,9 +11966,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "다음 것: 세부 사항 &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "다음 것: 세부 사항 →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "어떤 관심사입니까?",
@@ -12001,9 +12061,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "다음 것: 접촉 &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "다음 것: 접촉 →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "우리는 어떻게 당신을 도달 할 수 있습니까?",
@@ -12031,9 +12091,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "검토 &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "검토 →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "자주 묻는 질문",
@@ -12358,15 +12418,15 @@
           }
         },
         "lt": {
-          "file": "7641fccca082",
+          "file": "0adf30e3c39a",
           "counts": {
-            "esri": 12,
+            "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
-            "stale": 0,
+            "machine": 123,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -12546,9 +12606,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Kitas: detalės & carr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Kitas: detalės →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Koks rūpestis?",
@@ -12641,9 +12701,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Kitas: Kontaktai & rar;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Kitas: Kontaktai →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kaip mes galime su jumis susisiekti?",
@@ -12671,9 +12731,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review & carr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review & carr;"
             },
             "reviewYourReport": {
               "t": "Peržiūrėkite savo ataskaitą",
@@ -12900,6 +12960,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Kraunama…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Pateikdami savo ataskaitą, prašome palaukti",
               "src": "machine",
@@ -13003,14 +13068,14 @@
           }
         },
         "lv": {
-          "file": "50ea38de934b",
+          "file": "5f82e5087bec",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -13191,9 +13256,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Nākamais: Detaļas &rrr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Nākamais: Detaļas →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Kas par to uztraucas?",
@@ -13286,9 +13351,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Nākamais: Contact &rrr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Nākamais: Contact →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kā mēs varam sasniegt tevi?",
@@ -13316,9 +13381,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Pārskatīšana &rr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Pārskatīšana →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Pārskatiet savu ziņojumu",
@@ -13545,6 +13610,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Ielādē…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Iesniedzot savu ziņojumu, lūdzu, uzgaidiet",
               "src": "machine",
@@ -13648,15 +13718,15 @@
           }
         },
         "no": {
-          "file": "e27a3b37a58d",
+          "file": "c847d0cb103b",
           "counts": {
-            "esri": 13,
-            "esri-check": 0,
+            "esri": 12,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
-            "machine": 126,
-            "stale": 0,
+            "machine": 123,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -13836,9 +13906,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Neste: Detaljer &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Neste: Detaljer →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Hva er bekymringen?",
@@ -13931,9 +14001,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Neste: Kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Neste: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Hvordan kan vi nå deg?",
@@ -13961,9 +14031,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review &rarr;"
             },
             "reviewYourReport": {
               "t": "Se rapporten din",
@@ -14293,14 +14363,14 @@
           }
         },
         "nl": {
-          "file": "4c714caf53dd",
+          "file": "d1970ab9f2be",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -14481,9 +14551,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Volgende: Details &rr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Volgende: Details →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Wat is het probleem?",
@@ -14576,9 +14646,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Volgende: Contact &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Volgende: Contact →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Hoe kunnen we je bereiken?",
@@ -14606,9 +14676,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Evaluatie",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Evaluatie →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Beoordeel uw rapport",
@@ -14938,14 +15008,14 @@
           }
         },
         "pl": {
-          "file": "56b715d91926",
+          "file": "2d1ca48ed2fa",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -15126,9 +15196,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Następny: Szczegóły & rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Następny: Szczegóły →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "O co chodzi?",
@@ -15221,9 +15291,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Następny: Kontakt & rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Następny: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Jak możemy się z tobą skontaktować?",
@@ -15251,9 +15321,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Przegląd & rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Przegląd →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Przegląd sprawozdania",
@@ -15583,14 +15653,14 @@
           }
         },
         "pt-br": {
-          "file": "1e2170f59855",
+          "file": "4b66a6fb5dd1",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -15771,9 +15841,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Próximo: Detalhes",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Próximo: Detalhes →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Qual é a preocupação?",
@@ -15866,9 +15936,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Próximo: contate o &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Próximo: contate o →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Como podemos contatá-lo?",
@@ -15896,9 +15966,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Revisão &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Revisão →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Reveja seu relatório.",
@@ -16125,6 +16195,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Carregando…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Submetendo seu relatório, por favor espere",
               "src": "machine",
@@ -16228,14 +16303,14 @@
           }
         },
         "pt-pt": {
-          "file": "a82eabca9de4",
+          "file": "7f168d70e50f",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -16416,9 +16491,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Próximo: Detalhes &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Próximo: Detalhes →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Qual é a preocupação?",
@@ -16511,9 +16586,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Próximo: Contactar o &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Próximo: Contactar o →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Como podemos contactá-lo?",
@@ -16541,9 +16616,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Rever o &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Rever o →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Reveja seu relatório",
@@ -16770,6 +16845,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "A carregar…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Enviando seu relatório, por favor aguarde",
               "src": "machine",
@@ -16873,14 +16953,14 @@
           }
         },
         "ro": {
-          "file": "6329a6c4ba4b",
+          "file": "e07990500db2",
           "counts": {
             "esri": 11,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 127,
+            "machine": 124,
             "stale": 0,
             "missing": 0
           },
@@ -17061,9 +17141,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Următor →: Detalii &rr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Următor: Detalii →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Care este problema?",
@@ -17156,9 +17236,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Următor →: Contactați &rrr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Următor: Contactați →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Cum putem da de tine?",
@@ -17186,9 +17266,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Revizuire &rrr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Revizuire →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Revizuiţi - vă raportul",
@@ -17420,6 +17500,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Se încarcă…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Vă prezentăm raportul, vă rog aşteptaţi.",
               "src": "machine",
@@ -17523,14 +17608,14 @@
           }
         },
         "ru": {
-          "file": "ed01007bebd0",
+          "file": "6a302e7ebcdb",
           "counts": {
             "esri": 11,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 127,
+            "machine": 124,
             "stale": 0,
             "missing": 0
           },
@@ -17711,9 +17796,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Подробности &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Подробности →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "В чем проблема?",
@@ -17806,9 +17891,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Источник: Contact &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Источник: Contact →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Как мы можем связаться с вами?",
@@ -17841,9 +17926,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Обзор &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Обзор →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Просмотрите свой отчет",
@@ -18070,6 +18155,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Загрузка…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Отправьте свой отчет, пожалуйста, подождите",
               "src": "machine",
@@ -18173,14 +18263,14 @@
           }
         },
         "sk": {
-          "file": "20e21da3adb4",
+          "file": "d5e4add488ab",
           "counts": {
-            "esri": 11,
+            "esri": 9,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 5,
             "existing": 0,
-            "machine": 124,
+            "machine": 121,
             "stale": 0,
             "missing": 3
           },
@@ -18361,9 +18451,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Ďalšie: Detaily &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Ďalšie: Detaily →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "O čo ide?",
@@ -18446,14 +18536,19 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Ďalšie: Kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Ďalšie: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Ako sa k vám dostaneme?",
               "src": "machine",
               "h": "fb905130625e"
+            },
+            "name": {
+              "t": "Názov",
+              "src": "manual",
+              "h": "709a23220f2c"
             },
             "yourFullName": {
               "t": "Vaše celé meno",
@@ -18481,9 +18576,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Preskúmanie &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Preskúmanie →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Review your report",
@@ -18705,6 +18800,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Načítava sa…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Predloženie správy, prosím počkajte.",
               "src": "machine",
@@ -18808,15 +18908,15 @@
           }
         },
         "sl": {
-          "file": "b060e2fc7ac9",
+          "file": "246ca31ac000",
           "counts": {
-            "esri": 11,
-            "esri-check": 2,
+            "esri": 12,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 123,
-            "stale": 0,
+            "machine": 120,
+            "stale": 1,
             "missing": 3
           },
           "entries": {
@@ -18996,9 +19096,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Naprej: Podrobnosti &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Naprej: Podrobnosti →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Kaj te skrbi?",
@@ -19091,9 +19191,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Naprej: Kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Naprej: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kako lahko pridemo do vas?",
@@ -19121,9 +19221,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "&rrr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "&rrr;"
             },
             "reviewYourReport": {
               "t": "Pregledajte svoje poročilo",
@@ -19345,6 +19445,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Nalaganje…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Predložitev poročila, prosim, počakajte.",
               "src": "machine",
@@ -19438,14 +19543,14 @@
           }
         },
         "sr": {
-          "file": "f9d50475acb6",
+          "file": "f0fb73523708",
           "counts": {
             "esri": 12,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -19626,9 +19731,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Следећи: Details &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Следећи: Details →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "U èemu je problem?",
@@ -19721,9 +19826,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Следећи: контакт & rrr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Следећи: контакт →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Kako možemo da vas dobijemo?",
@@ -19751,9 +19856,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Преглед & rrr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Преглед →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Pregledaj svoj izveštaj.",
@@ -19980,6 +20085,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Učitavanje…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Podnoseæi izveštaj, molim vas saèekajte.",
               "src": "machine",
@@ -20083,14 +20193,14 @@
           }
         },
         "sv": {
-          "file": "f6142b730106",
+          "file": "fcb963f9ea86",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -20271,9 +20381,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Nästa: Detaljer &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Nästa: Detaljer →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Vad är oron?",
@@ -20366,9 +20476,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Nästa: Kontakt &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Nästa: Kontakt →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Hur kan vi nå dig?",
@@ -20396,9 +20506,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Granska &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Granska →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Granska din rapport",
@@ -20728,15 +20838,15 @@
           }
         },
         "th": {
-          "file": "255896e43f1f",
+          "file": "6a4df08e8f88",
           "counts": {
             "esri": 11,
-            "esri-check": 2,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 126,
-            "stale": 0,
+            "machine": 123,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -20916,9 +21026,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "ถัดไป: รายละเอียด & rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "ถัดไป: รายละเอียด →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "อะไร คือ ความ ห่วงใย?",
@@ -20949,6 +21059,11 @@
               "t": "-เลือก -",
               "src": "machine",
               "h": "3fcf5699bae0"
+            },
+            "description": {
+              "t": "รายละเอียด",
+              "src": "manual",
+              "h": "55f8ebc805e6"
             },
             "describeTheConcernInDetail": {
               "t": "จง พรรณนา ความ ห่วงใย ใน ราย ละเอียด...",
@@ -21011,9 +21126,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "ถัดไป:",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "ถัดไป: →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "เราจะติดต่อคุณได้ยังไง",
@@ -21041,9 +21156,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review & Rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review & Rarr;"
             },
             "reviewYourReport": {
               "t": "ทบทวน รายงาน ของ คุณ",
@@ -21270,6 +21385,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "กำลังโหลด…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "กําลังส่งรายงานของคุณ โปรดรอสักครู่",
               "src": "machine",
@@ -21373,15 +21493,15 @@
           }
         },
         "tr": {
-          "file": "a8ac22f82229",
+          "file": "4d6da50a5c1c",
           "counts": {
-            "esri": 11,
+            "esri": 10,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 127,
-            "stale": 0,
+            "machine": 124,
+            "stale": 1,
             "missing": 0
           },
           "entries": {
@@ -21561,9 +21681,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Sonraki: Detay &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Sonraki: Detay →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Endişe nedir?",
@@ -21656,9 +21776,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Sonraki: İletişim &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Sonraki: İletişim →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Size nasıl ulaşabiliriz?",
@@ -21686,9 +21806,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Review &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "src": "stale",
+              "h": "2d28dc8a0ba1",
+              "old": "Review &rarr;"
             },
             "reviewYourReport": {
               "t": "Raporunuz",
@@ -21920,6 +22040,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Yükleniyor…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Raporunuzu gönderin lütfen bekleyin",
               "src": "machine",
@@ -22023,14 +22148,14 @@
           }
         },
         "zh-cn": {
-          "file": "68920ee7abcc",
+          "file": "95e6beed23ab",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -22211,9 +22336,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "下一步: 细节( R);",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "下一步: 细节 →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "问题何在?",
@@ -22306,9 +22431,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "下一步: 联系人( R) ;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "下一步: 联系人 →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "我们怎么联系你?",
@@ -22336,9 +22461,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "审查( R) ;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "审查 →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "审查您的报告",
@@ -22668,14 +22793,14 @@
           }
         },
         "uk": {
-          "file": "d224f79650d6",
+          "file": "29813957dd2f",
           "counts": {
             "esri": 12,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -22856,9 +22981,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "далі: Деталі &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "далі: Деталі →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Що таке занепокоєння?",
@@ -22951,9 +23076,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Далі: Зв'язатися з &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Далі: Зв'язатися з →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Як дістатися до нас?",
@@ -22981,9 +23106,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Огляд &rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Огляд →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Переглянути звіт",
@@ -23313,14 +23438,14 @@
           }
         },
         "vi": {
-          "file": "f704b2b569cd",
+          "file": "126ba0e4c248",
           "counts": {
             "esri": 11,
-            "esri-check": 1,
+            "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 127,
+            "machine": 124,
             "stale": 0,
             "missing": 0
           },
@@ -23501,9 +23626,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "Kế: Chi tiết &rarr;",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "Kế: Chi tiết →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "Mối quan tâm là gì?",
@@ -23596,9 +23721,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "Tiếp theo: liên lạc &rarr;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "Tiếp theo: liên lạc →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "Chúng tôi liên lạc với anh bằng cách nào?",
@@ -23631,9 +23756,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "Xem lại & Rarr;",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "Xem lại →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "Hãy ôn lại báo cáo của bạn",
@@ -23860,6 +23985,11 @@
               "src": "machine",
               "h": "e23ed219a920"
             },
+            "loading": {
+              "t": "Đang tải…",
+              "src": "manual",
+              "h": "33ce417454bf"
+            },
             "submittingYourReportPleaseWait": {
               "t": "Xin vui lòng chờ",
               "src": "machine",
@@ -23963,14 +24093,14 @@
           }
         },
         "zh-hk": {
-          "file": "ad3a5ba29b5b",
+          "file": "b8982817ea87",
           "counts": {
-            "esri": 13,
-            "esri-check": 0,
+            "esri": 12,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -24151,9 +24281,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "下一步: 細節( R)",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "下一步: 細節 →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "問題何在?",
@@ -24246,9 +24376,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "下一步: 聯絡人( R) ;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "下一步: 聯絡人 →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "我們怎麼聯繫到你?",
@@ -24276,9 +24406,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "檢視( R);",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "檢視 →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "檢視您的報告",
@@ -24608,14 +24738,14 @@
           }
         },
         "zh-tw": {
-          "file": "ad3a5ba29b5b",
+          "file": "b8982817ea87",
           "counts": {
-            "esri": 13,
-            "esri-check": 0,
+            "esri": 12,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 126,
+            "machine": 123,
             "stale": 0,
             "missing": 0
           },
@@ -24796,9 +24926,9 @@
               "h": "bd5b78700694"
             },
             "nextDetailsRarr": {
-              "t": "下一步: 細節( R)",
-              "src": "machine",
-              "h": "4b734a987932"
+              "t": "下一步: 細節 →",
+              "src": "manual",
+              "h": "ee8d2a397b6c"
             },
             "whatSTheConcern": {
               "t": "問題何在?",
@@ -24891,9 +25021,9 @@
               "h": "c82db2744fa4"
             },
             "nextContactRarr": {
-              "t": "下一步: 聯絡人( R) ;",
-              "src": "machine",
-              "h": "5b4eadca272a"
+              "t": "下一步: 聯絡人 →",
+              "src": "manual",
+              "h": "907cce8f05b1"
             },
             "howCanWeReachYou": {
               "t": "我們怎麼聯繫到你?",
@@ -24921,9 +25051,9 @@
               "h": "bde87a097510"
             },
             "reviewRarr": {
-              "t": "檢視( R);",
-              "src": "machine",
-              "h": "c4779997a9db"
+              "t": "檢視 →",
+              "src": "manual",
+              "h": "2d28dc8a0ba1"
             },
             "reviewYourReport": {
               "t": "檢視您的報告",
@@ -25966,8 +26096,8 @@
         "bg": {
           "file": "2baeabdc5a21",
           "counts": {
-            "esri": 9,
-            "esri-check": 1,
+            "esri": 10,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -31796,8 +31926,8 @@
         "fr": {
           "file": "c652155b6205",
           "counts": {
-            "esri": 9,
-            "esri-check": 1,
+            "esri": 10,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -36451,8 +36581,8 @@
         "lt": {
           "file": "e7d9b4e84342",
           "counts": {
-            "esri": 8,
-            "esri-check": 1,
+            "esri": 9,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -41111,8 +41241,8 @@
         "ru": {
           "file": "a81db47e9992",
           "counts": {
-            "esri": 9,
-            "esri-check": 1,
+            "esri": 10,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,

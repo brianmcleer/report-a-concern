@@ -270,7 +270,7 @@ System.register([], function (e) {
         uiChooseSortOrderForTicketList: "Kies volgorde voor ticketlijst",
         uiListViewStyle: "Lijstweergavestijl",
         uiOnlyShowTicketsVisibleInThe: "Alleen zichtbare tickets tonen in de huidige kaartweergave",
-        uiFilterByCurrentMapExtent: "Filteren op huidige kaartomvang",
+        uiFilterByCurrentMapExtent: "Filteren op huidige kaartextent",
         uiOf: "van",
         uiTicketsPg: "tickets · pg",
         uiRefreshTicketList: "Kaartenlijst vernieuwen",

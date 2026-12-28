@@ -4,6 +4,7 @@ import { JimuMapViewComponent, type JimuMapView } from "jimu-arcgis";
 import type { IMConfig } from "../config";
 import { beacon } from "../shared/beacon";
 import type { BeaconHandle } from "../shared/beacon";
+import { installA11yPatch } from "../shared/a11y-patch";
 import { isValidEmail, PHONE_DIGITS_RE, stripPhoneDigits } from "./lib/validators";
 import { containsProfanity } from "./lib/profanity";
 import { CATEGORY_BOUNDARY_MAP } from "./lib/categoryBoundaries";
@@ -1532,10 +1533,12 @@ function resolveTheme(theme: any): ThemeColors {
         warningBg: hexToLight(warning, 0.08),
         warningBorder: hexToLight(warning, 0.3),
         text: dark,
-        // AA-compliant muted colors: textLight #595959 (7:1), textMuted #767676 (4.54:1) on white.
+        // AA-compliant muted colors. textMuted was #767676, which is 4.54:1 on white but only
+        // 4.01:1 on the app background #f4f0ef, so it failed WCAG 1.4.3 there. #595959 is
+        // 6.19:1 on #f4f0ef and 7:1 on white.
         // Kept as literals on purpose: a theme's hint color is not guaranteed to pass contrast.
         textLight: "#595959",
-        textMuted: "#767676",
+        textMuted: "#595959",
         border: "#ccc",
         divider,
         inputBg: surface,
@@ -2208,6 +2211,8 @@ export default class ReportAConcernSubmit extends React.PureComponent<
 
     componentDidMount(): void {
         this.beacon = beacon.init(this.props);
+        // Shared accessibility patch for Esri's own markup (see shared/a11y-patch.ts).
+        installA11yPatch();
 
         // ── Restore wizard state after rotation-triggered remount ──
         const saved = loadWizardState();

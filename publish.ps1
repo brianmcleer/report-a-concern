@@ -40,7 +40,7 @@ $ErrorActionPreference = "Stop"
 # ----- EDIT THESE PER MACHINE -----------------------------------------------
 $RepoName       = "report-a-concern"
 $RepoVisibility = "public"      # only used by gh repo create on the very first run
-$ExbWidgets     = "C:\arcgis-experience-builder-1.21\client\your-extensions\widgets"
+$ExbWidgets     = "C:\arcgis-experience-builder-1.22\client\your-extensions\widgets"
 $Widgets        = @("rac-manager", "report-a-concern-submit")
 $RepoDescription = "Citizen service request (311 style) system on ArcGIS Enterprise: Experience Builder submit and manager widgets, geodatabase schema, Flask proxy, notification and report scripts."
 $RepoTopics      = @("arcgis", "arcgis-enterprise", "arcgis-experience-builder", "exb-widget", "experience-builder", "python", "arcpy", "service-requests", "311")

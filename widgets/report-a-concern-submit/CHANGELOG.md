@@ -2,6 +2,12 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 3.3.1 (2026-12-28)
+
+- Accessibility (WCAG 1.4.3): muted text was `#767676`, which is 4.01:1 on the app background `#f4f0ef` (needs 4.5:1). It is now `#595959` (6.19:1). This covers the step labels, "Search by address", "or use the map" and the hint lines.
+- Accessibility (WCAG 2.1 AA): the widget now loads the shared accessibility patch (`src/shared/a11y-patch.ts` 1.0.0) once per page. It corrects markup in Esri's own parts that fails axe 4.10.2 scans and has no setting: the builder Window (`aria-modal` on `role="document"`, dialog named only "Window"), the Views Navigation and Menu widgets (`role="menu"` around a tab list), nested group layers in the layer list (`treegrid` inside `rowgroup`), unnamed dropdown buttons, and Text widgets that scroll with no keyboard access. It does not run in the builder. Set `window.__cgjA11yPatchOff = true` to switch it off. Re-check after each Experience Builder upgrade.
+- Fixed: the Next and Review buttons showed the raw text `&rarr;` instead of an arrow, because the strings are rendered as plain text. `nextDetailsRarr`, `nextContactRarr` and `reviewRarr` now hold the arrow character in `default.ts` and in all 39 translation files. Machine translation had mangled the entity in most languages (for example `& rarr;`, `&rrr;`, `( R);`); those leftovers are removed. Two strings that had lost their word (`reviewRarr` in `et` and `sl`) fall back to English. A few others are still only partly translated (for example `reviewRarr` in `es`, `ar`, `cs`, `lt`, `th`) and need a fresh run of exb-i18n-kit.
+
 ## 3.3.0 (2026-10-15)
 
 - Added: interface and settings panel strings localized into 39 languages with exb-i18n-kit (`translatedLocales` in `manifest.json`, `src/runtime/translations/*.js`, `src/setting/translations/*.js`, `i18n-t.ts` in each part). The app language drives the widget; English is the fallback. Dates and numbers format in the app locale.

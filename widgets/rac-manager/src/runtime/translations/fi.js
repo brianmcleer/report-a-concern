@@ -308,7 +308,7 @@ System.register([], function (e) {
         exportingToExcelPleaseWait: "Viemme Exceliin.",
         exportToLocaleStringTicketsToExcel: "Vie {toLocaleString} liput Exceliin",
         exporting: "Viedään...",
-        loading: "Ladataan…",
+        loading: "Ladataan...",
         unknownError: "tuntematon virhe",
         unserializableError: "epätavallinen virhe",
         ticketValueFullCatStatusStatusLabelPriority: "Lippu {value}{fullCat}, tila {statusLabel}, ensisijainen {priLabel}",
