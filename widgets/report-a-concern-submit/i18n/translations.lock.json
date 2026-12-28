@@ -156,8 +156,8 @@
             "manual": 4,
             "existing": 0,
             "machine": 123,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -464,11 +464,6 @@
               "t": "10.digit US number, e.g. (970) 555-0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review \"rarr;"
             },
             "reviewYourReport": {
               "t": "Review your Report",
@@ -2696,8 +2691,8 @@
             "manual": 3,
             "existing": 0,
             "machine": 123,
-            "stale": 2,
-            "missing": 0
+            "stale": 0,
+            "missing": 2
           },
           "entries": {
             "_widgetLabel": {
@@ -2970,11 +2965,6 @@
               "src": "machine",
               "h": "c82db2744fa4"
             },
-            "nextContactRarr": {
-              "src": "stale",
-              "h": "907cce8f05b1",
-              "old": "Next: Contact & rarr;"
-            },
             "howCanWeReachYou": {
               "t": "Jak se vám můžeme dovolat?",
               "src": "machine",
@@ -3004,11 +2994,6 @@
               "t": "10- místné číslo USA, např. (970) 555-0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review & rarr;"
             },
             "reviewYourReport": {
               "t": "Přezkum Vaší zprávy",
@@ -4001,8 +3986,8 @@
             "manual": 3,
             "existing": 0,
             "machine": 124,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -4309,11 +4294,6 @@
               "t": "10-stellige US-Nummer, z. B. (970) 555-0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review &rarr;"
             },
             "reviewYourReport": {
               "t": "Überprüfen Sie Ihren Bericht",
@@ -5301,8 +5281,8 @@
             "manual": 3,
             "existing": 0,
             "machine": 124,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -5604,11 +5584,6 @@
               "t": "10-digit US number, e.g. (970) 555-0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review \"rar;"
             },
             "reviewYourReport": {
               "t": "Revisa tu informe",
@@ -5956,8 +5931,8 @@
             "manual": 2,
             "existing": 0,
             "machine": 123,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -6259,11 +6234,6 @@
               "t": "10-kohaline USA number, nt (970) 555–0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "&rarr;"
             },
             "reviewYourReport": {
               "t": "Vaata üle oma aruanne",
@@ -12426,8 +12396,8 @@
             "manual": 3,
             "existing": 0,
             "machine": 123,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -12729,11 +12699,6 @@
               "t": "10 skaitmenų JAV numeris, pvz. (970) 555- 0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review & carr;"
             },
             "reviewYourReport": {
               "t": "Peržiūrėkite savo ataskaitą",
@@ -13726,8 +13691,8 @@
             "manual": 2,
             "existing": 0,
             "machine": 123,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -14029,11 +13994,6 @@
               "t": "10 siffer US-nummer, f.eks. (970) 555-0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review &rarr;"
             },
             "reviewYourReport": {
               "t": "Se rapporten din",
@@ -18916,8 +18876,8 @@
             "manual": 3,
             "existing": 0,
             "machine": 120,
-            "stale": 1,
-            "missing": 3
+            "stale": 0,
+            "missing": 4
           },
           "entries": {
             "_widgetLabel": {
@@ -19219,11 +19179,6 @@
               "t": "10-mestna ameriška številka, npr. (970) 555-0123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "&rrr;"
             },
             "reviewYourReport": {
               "t": "Pregledajte svoje poročilo",
@@ -20846,8 +20801,8 @@
             "manual": 4,
             "existing": 0,
             "machine": 123,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -21154,11 +21109,6 @@
               "t": "10 หลัก US, e.g. (970) 555-0123.",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review & Rarr;"
             },
             "reviewYourReport": {
               "t": "ทบทวน รายงาน ของ คุณ",
@@ -21501,8 +21451,8 @@
             "manual": 3,
             "existing": 0,
             "machine": 124,
-            "stale": 1,
-            "missing": 0
+            "stale": 0,
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -21804,11 +21754,6 @@
               "t": "10 dijital ABD numarası, e.g. (970) 555-0123123123",
               "src": "machine",
               "h": "bde87a097510"
-            },
-            "reviewRarr": {
-              "src": "stale",
-              "h": "2d28dc8a0ba1",
-              "old": "Review &rarr;"
             },
             "reviewYourReport": {
               "t": "Raporunuz",

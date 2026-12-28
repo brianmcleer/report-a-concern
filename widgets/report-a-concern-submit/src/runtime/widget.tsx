@@ -5939,17 +5939,21 @@ export default class ReportAConcernSubmit extends React.PureComponent<
                             </a>
                         ) : img;
                     })()}
-                    <span style={(() => {
+                    <h1 style={(() => {
                         const align = cfg?.headerTitleAlign ?? "left";
                         return {
                             flex: 1,
+                            margin: 0,
+                            fontSize: "inherit",
+                            fontWeight: "inherit",
+                            lineHeight: "inherit",
                             textAlign: align as React.CSSProperties["textAlign"],
                             // "left" needs no special treatment beyond natural flow,
                             // but flex:1 is set for all so center/right work correctly
                         };
                     })()}>
                         {cfg?.headerTitle || this.nls('reportAConcern')}
-                    </span>
+                    </h1>
                 </header>
 
                 {!mid && (

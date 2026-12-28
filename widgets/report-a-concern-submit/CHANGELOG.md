@@ -2,6 +2,10 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 3.3.2 (2026-12-28)
+
+- Accessibility (WCAG 1.3.1, 2.4.6): the header title is now an `<h1>` (it was a plain `<span>`), so the page has a level 1 heading above the step headings. Size, weight and alignment are unchanged.
+
 ## 3.3.1 (2026-12-28)
 
 - Accessibility (WCAG 1.4.3): muted text was `#767676`, which is 4.01:1 on the app background `#f4f0ef` (needs 4.5:1). It is now `#595959` (6.19:1). This covers the step labels, "Search by address", "or use the map" and the hint lines.
